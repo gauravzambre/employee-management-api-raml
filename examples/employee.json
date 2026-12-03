@@ -1,0 +1,20 @@
+{
+  "employeeId": "EMP10001",
+  "firstName": "Aarav",
+  "lastName": "Sharma",
+  "email": "aarav.sharma@example.com",
+  "phone": "+919876543210",
+  "department": "Engineering",
+  "designation": "Software Engineer",
+  "salary": 65000,
+  "dateOfJoining": "2024-04-15",
+  "status": "ACTIVE",
+  "address": {
+    "street": "12 Park Street",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "zipCode": "700016",
+    "country": "India"
+  },
+  "managerId": "EMP10002"
+}
